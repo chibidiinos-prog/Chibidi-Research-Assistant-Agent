@@ -3,5 +3,8 @@ __pycache__/
 *.pyc
 .vscode/
 .env.*
-
+# Ignore secret key
 sk-research-agent.txt
+# Ignore Microsoft Word temporary files
+~$*.docx
+~$*.doc
